@@ -64,7 +64,7 @@ h1,h2,h3,h4{line-height:1.1}
 .portrait-panel::before{position:absolute;inset:0;content:"";z-index:-1;background:linear-gradient(#97bdce0d 1px,transparent 1px),linear-gradient(90deg,#97bdce0d 1px,transparent 1px);background-size:22px 22px;mask-image:linear-gradient(#000,transparent 90%)}
 .portrait-code{display:flex;justify-content:space-between;gap:10px;padding:15px 19px;color:#abc6cc}
 .portrait-code-separator{color:#617f87}
-.portrait-panel img{width:100%;aspect-ratio:1.04;max-height:390px;object-fit:cover;object-position:50% 42%;position:relative;z-index:-1}
+.portrait-panel img{width:100%;aspect-ratio:1.04;max-height:390px;object-fit:cover;object-position:50% 0%;position:relative;z-index:-1}
 .portrait-label{display:flex;align-items:center;justify-content:space-between;gap:10px;background:linear-gradient(180deg,#11232c,#13262b);padding:15px 20px;border-top:1px solid #42636a}
 .portrait-label .mini-label{display:block;color:#9cb8c0;margin-bottom:3px;font-size:9px}
 .portrait-label strong{display:block;font-size:16px;line-height:1.2}
@@ -93,7 +93,7 @@ h1,h2,h3,h4{line-height:1.1}
 .filters button[aria-pressed="true"]{background:#203d3a;border-color:#6dbcae;color:var(--accent)}
 .filter-count{color:var(--subtle);letter-spacing:.02em;text-transform:none;font-size:11px}
 .noscript-note{color:var(--muted);font-size:13px}
-.project-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:17px;align-items:start}
+.project-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:17px;align-items:stretch}
 .project-card{grid-column:span 4;display:flex;flex-direction:column;min-width:0;background:linear-gradient(150deg,#16232d,#121c25 62%);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;box-shadow:0 6px 20px #05090c29;transition:border-color .2s,box-shadow .2s}
 .project-card:hover{border-color:#426872;box-shadow:0 10px 28px #02060866}
 .project-card.flagship{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.09fr) minmax(0,.91fr);min-height:448px}
@@ -131,7 +131,7 @@ h1,h2,h3,h4{line-height:1.1}
 .small-stat span{padding:0 4px;color:#718f9b}
 .tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0}
 .tags li{border:1px solid #344957;border-radius:5px;background:#182731;padding:5px 8px;color:#a9c7cc;font-size:10.5px;font-weight:520;line-height:1.2;white-space:normal}
-.case{border-top:1px solid var(--border);margin-top:4px;padding-top:3px}
+.case{border-top:1px solid var(--border);margin-top:auto;padding-top:3px}
 .case summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;min-height:40px;color:#d7eeeb;list-style:none;font-size:12px;font-weight:650;padding:4px 0}
 .case summary::-webkit-details-marker{display:none}
 .case-arrow{display:inline-grid;place-items:center;border:1px solid #3e5a65;background:#1a3038;color:var(--accent);width:29px;height:29px;border-radius:7px;font-size:15px;transition:transform .2s,background .2s}
@@ -255,14 +255,14 @@ h1,h2,h3,h4{line-height:1.1}
  .hero h1{font-size:clamp(57px,14vw,91px);line-height:.9;letter-spacing:-.075em;margin-bottom:15px}
  .hero-subtitle{font-size:clamp(24px,6.5vw,37px);margin-bottom:18px}
  .hero-intro{font-size:15px;line-height:1.65;margin-bottom:20px}
- .hero-aside{grid-template-columns:1fr 1fr;gap:10px;align-items:stretch}
- .portrait-panel img{max-height:330px;aspect-ratio:1}
+ .hero-aside{grid-template-columns:1fr;gap:10px;align-items:stretch}
+ .portrait-panel img{max-height:365px;aspect-ratio:1.08;object-position:50% 0%}
  .portrait-code{font-size:8px;letter-spacing:0;gap:4px;padding:9px}
  .portrait-label{padding:9px 10px}
  .portrait-label .mini-label{font-size:8px}.portrait-label strong{font-size:12px}
  .portrait-cross{font-size:22px}
- .hero-facts{grid-template-columns:1fr;align-content:stretch}
- .hero-facts>div{padding:10px 12px;border-right:0;border-bottom:1px solid var(--border);gap:5px;justify-content:center}
+ .hero-facts{grid-template-columns:repeat(3,minmax(0,1fr));align-content:stretch}
+ .hero-facts>div{padding:10px 12px;border-right:1px solid var(--border);border-bottom:0;gap:5px;justify-content:center}
  .hero-facts strong{font-size:25px}
  .hero-facts>div>span{font-size:11px}
  .about-band{grid-template-columns:1fr;gap:20px;padding:32px 0;margin-bottom:44px}
