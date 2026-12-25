@@ -1,313 +1,100 @@
-
-"use strict";
-
-document.addEventListener("DOMContentLoaded", () => {
-
-    // =========================================
-    // 1. ELEMENTS AND SETTINGS
-    // =========================================
-
-    const nav = document.querySelector(".site-nav");
-    const themeToggle = document.getElementById("theme-toggle");
-    const menuToggle = document.getElementById("menu-toggle");
-    const mobileNavigation = document.getElementById("mobile-navigation");
-    const backToTop = document.getElementById("back-to-top");
-
-    const mobileQuery = window.matchMedia("(max-width: 600px)");
-    const motionQuery = window.matchMedia(
-        "(prefers-reduced-motion: reduce)"
-    );
-
-    const THEME_KEY = "portfolio-theme";
-
-    const navLinks = Array.from(
-        document.querySelectorAll('.nav-links a[href^="#"]')
-    );
-
-    const sections = navLinks
-        .map(link => {
-            const id = link.getAttribute("href").slice(1);
-            return document.getElementById(id);
-        })
-        .filter(Boolean);
-
-
-    // =========================================
-    // 2. LUCIDE ICONS
-    // =========================================
-
-    function initializeIcons() {
-        if (typeof lucide !== "undefined") {
-            lucide.createIcons();
-        }
-    }
-
-    function changeIcon(button, iconName) {
-        if (!button) return;
-
-        button.innerHTML =
-            `<i data-lucide="${iconName}" aria-hidden="true"></i>`;
-
-        initializeIcons();
-    }
-
-    initializeIcons();
-
-
-    // =========================================
-    // 3. LOCAL STORAGE HELPERS
-    // =========================================
-
-    function readTheme() {
-        try {
-            return localStorage.getItem(THEME_KEY);
-        } catch (error) {
-            return null;
-        }
-    }
-
-    function saveTheme(theme) {
-        try {
-            localStorage.setItem(THEME_KEY, theme);
-        } catch (error) {
-            // The website remains functional without storage.
-        }
-    }
-
-
-    // =========================================
-    // 4. DARK MODE
-    // =========================================
-
-    function setTheme(theme) {
-        const isDark = theme === "dark";
-
-        document.body.classList.toggle("dark-mode", isDark);
-
-        document.documentElement.style.colorScheme =
-            isDark ? "dark" : "light";
-
-        if (themeToggle) {
-            themeToggle.setAttribute(
-                "aria-label",
-                isDark
-                    ? "Switch to light mode"
-                    : "Switch to dark mode"
-            );
-
-            themeToggle.setAttribute(
-                "aria-pressed",
-                String(isDark)
-            );
-
-            changeIcon(themeToggle, isDark ? "sun" : "moon");
-        }
-    }
-
-    const savedTheme = readTheme();
-
-    setTheme(savedTheme === "dark" ? "dark" : "light");
-
-    if (themeToggle) {
-        themeToggle.addEventListener("click", () => {
-            const isDark = document.body.classList.contains(
-                "dark-mode"
-            );
-
-            const nextTheme = isDark ? "light" : "dark";
-
-            setTheme(nextTheme);
-            saveTheme(nextTheme);
-        });
-    }
-
-
-    // =========================================
-    // 5. HAMBURGER MENU
-    // =========================================
-
-    function isMenuOpen() {
-        return mobileNavigation
-            ? mobileNavigation.classList.contains("open")
-            : false;
-    }
-
-    function setMenuState(open) {
-        if (!menuToggle || !mobileNavigation) return;
-
-        const shouldOpen = Boolean(open && mobileQuery.matches);
-
-        mobileNavigation.classList.toggle("open", shouldOpen);
-
-        menuToggle.setAttribute(
-            "aria-expanded",
-            String(shouldOpen)
-        );
-
-        menuToggle.setAttribute(
-            "aria-label",
-            shouldOpen
-                ? "Close navigation menu"
-                : "Open navigation menu"
-        );
-
-        changeIcon(menuToggle, shouldOpen ? "x" : "menu");
-    }
-
-    if (menuToggle && mobileNavigation) {
-
-        menuToggle.addEventListener("click", () => {
-            setMenuState(!isMenuOpen());
-        });
-
-        // Close menu when a link is selected.
-        navLinks.forEach(link => {
-            link.addEventListener("click", () => {
-                setMenuState(false);
-            });
-        });
-
-        // Close menu with Escape.
-        document.addEventListener("keydown", event => {
-            if (event.key === "Escape" && isMenuOpen()) {
-                setMenuState(false);
-                menuToggle.focus();
-            }
-        });
-
-        // Close menu when clicking outside it.
-        document.addEventListener("click", event => {
-            if (!isMenuOpen()) return;
-
-            const target = event.target;
-
-            if (
-                !mobileNavigation.contains(target) &&
-                !menuToggle.contains(target)
-            ) {
-                setMenuState(false);
-            }
-        });
-
-        // Reset when crossing the mobile breakpoint.
-        mobileQuery.addEventListener("change", () => {
-            setMenuState(false);
-            scheduleUpdate();
-        });
-
-        setMenuState(false);
-    }
-
-
-    // =========================================
-    // 6. ACTIVE NAVIGATION
-    // =========================================
-
-    function updateActiveNavigation() {
-        if (sections.length === 0) return;
-
-        const navHeight = nav ? nav.offsetHeight : 0;
-
-        const scrollPosition =
-            window.scrollY + navHeight + 100;
-
-        let activeId = null;
-
-        for (const section of sections) {
-            if (section.offsetTop <= scrollPosition) {
-                activeId = section.id;
-            }
-        }
-
-        const atBottom =
-            window.innerHeight + window.scrollY >=
-            document.documentElement.scrollHeight - 5;
-
-        if (atBottom && document.getElementById("contact")) {
-            activeId = "contact";
-        }
-
-        navLinks.forEach(link => {
-            const targetId =
-                link.getAttribute("href").slice(1);
-
-            const active = targetId === activeId;
-
-            link.classList.toggle("active", active);
-
-            if (active) {
-                link.setAttribute("aria-current", "location");
-            } else {
-                link.removeAttribute("aria-current");
-            }
-        });
-    }
-
-
-    // =========================================
-    // 7. BACK TO TOP
-    // =========================================
-
-    function updateBackToTop() {
-        if (!backToTop) return;
-
-        backToTop.classList.toggle(
-            "visible",
-            window.scrollY > 400
-        );
-    }
-
-    if (backToTop) {
-        backToTop.addEventListener("click", () => {
-            window.scrollTo({
-                top: 0,
-                behavior: motionQuery.matches
-                    ? "auto"
-                    : "smooth"
-            });
-        });
-    }
-
-
-    // =========================================
-    // 8. OPTIMIZED SCROLL AND RESIZE
-    // =========================================
-
-    let updateScheduled = false;
-
-    function updatePageState() {
-        updateActiveNavigation();
-        updateBackToTop();
-    }
-
-    function scheduleUpdate() {
-        if (updateScheduled) return;
-
-        updateScheduled = true;
-
-        window.requestAnimationFrame(() => {
-            updatePageState();
-            updateScheduled = false;
-        });
-    }
-
-    window.addEventListener("scroll", scheduleUpdate, {
-        passive: true
+/* Progressive enhancement; project text and case studies remain available with JavaScript disabled. */
+(() => {
+  'use strict';
+  document.documentElement.classList.add('js-enabled');
+
+  const menuButton = document.querySelector('.menu-toggle');
+  const navLinks = document.querySelector('#nav-links');
+  const menuLabel = menuButton?.querySelector('.menu-label');
+  const closeMenu = (focus = false) => {
+    if (!menuButton || !navLinks) return;
+    menuButton.setAttribute('aria-expanded', 'false');
+    navLinks.classList.remove('menu-open');
+    if (menuLabel) menuLabel.textContent = 'Menu';
+    if (focus) menuButton.focus();
+  };
+  if (menuButton && navLinks) {
+    menuButton.addEventListener('click', () => {
+      const open = menuButton.getAttribute('aria-expanded') !== 'true';
+      menuButton.setAttribute('aria-expanded', String(open));
+      navLinks.classList.toggle('menu-open', open);
+      if (menuLabel) menuLabel.textContent = open ? 'Close' : 'Menu';
     });
-
-    window.addEventListener("resize", scheduleUpdate, {
-        passive: true
+    navLinks.addEventListener('click', (event) => {
+      if (event.target.closest('a')) closeMenu();
     });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') closeMenu(true);
+    });
+    document.addEventListener('pointerdown', (event) => {
+      if (!menuButton.contains(event.target) && !navLinks.contains(event.target)) closeMenu();
+    });
+    const mobileMedia = window.matchMedia('(max-width: 760px)');
+    if (mobileMedia.addEventListener) mobileMedia.addEventListener('change', () => closeMenu());
+  }
 
-    window.addEventListener("load", scheduleUpdate);
+  const filters = Array.from(document.querySelectorAll('[data-filter]'));
+  const cards = Array.from(document.querySelectorAll('.project-card[data-categories]'));
+  const filterCount = document.querySelector('#filter-count');
+  const selectFilter = (filter) => {
+    const chosen = filters.find((button) => button.dataset.filter === filter);
+    if (!chosen) return;
+    filters.forEach((button) => button.setAttribute('aria-pressed', String(button === chosen)));
+    let visible = 0;
+    cards.forEach((card) => {
+      const matches = filter === 'all' || (card.dataset.categories || '').split(/\s+/).includes(filter);
+      card.hidden = !matches;
+      if (matches) visible += 1;
+    });
+    if (filterCount) filterCount.textContent = 'Showing ' + visible + (visible === 1 ? ' project' : ' projects');
+  };
+  filters.forEach((button) => button.addEventListener('click', () => selectFilter(button.dataset.filter)));
 
-    window.addEventListener("hashchange", scheduleUpdate);
+  const modelData = {
+    linear: { co: '0.3235', nox: '0.2449', note: 'Sensor-only baseline • nine current measurements' },
+    xgb: { co: '0.4808', nox: '0.3391', note: 'Sensor-only model • nine current measurements and derived features' },
+    history: { co: '0.7071', nox: '0.8884', note: 'Monitoring model • current measurements plus 24 earlier sensor and measured-emission records' }
+  };
+  const modelButtons = Array.from(document.querySelectorAll('[data-model]'));
+  const coR2 = document.querySelector('#co-r2');
+  const noxR2 = document.querySelector('#nox-r2');
+  const modelNote = document.querySelector('#model-note');
+  if (coR2 && noxR2 && modelNote) {
+    modelButtons.forEach((button) => button.addEventListener('click', () => {
+      const model = modelData[button.dataset.model];
+      if (!model) return;
+      modelButtons.forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
+      coR2.textContent = model.co;
+      noxR2.textContent = model.nox;
+      modelNote.textContent = model.note;
+    }));
+  }
 
+  const mistVisual = document.querySelector('.mist-visual');
+  const mistState = document.querySelector('#mist-state');
+  const alarmState = document.querySelector('#alarm-state');
+  const mistButtons = Array.from(document.querySelectorAll('[data-mist]'));
+  if (mistVisual && mistState && alarmState) {
+    mistButtons.forEach((button) => button.addEventListener('click', () => {
+      const detected = button.dataset.mist === 'detected';
+      mistButtons.forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
+      mistVisual.classList.toggle('is-detected', detected);
+      mistState.textContent = detected ? 'DETECTED' : 'CLEAR';
+      alarmState.textContent = detected ? 'ALARM ON' : 'ALARM OFF';
+    }));
+  }
 
-    // =========================================
-    // 9. INITIAL STATE
-    // =========================================
-
-    updatePageState();
-
-});
+  const revealHashTarget = () => {
+    const hash = window.location.hash.slice(1);
+    if (!hash) return;
+    let id;
+    try { id = decodeURIComponent(hash); } catch { return; }
+    const target = document.getElementById(id);
+    if (!target) return;
+    const parentCard = target.closest('.project-card');
+    if (parentCard?.hidden) selectFilter('all');
+    if (target.matches('details.case')) target.open = true;
+  };
+  window.addEventListener('hashchange', revealHashTarget);
+  revealHashTarget();
+})();

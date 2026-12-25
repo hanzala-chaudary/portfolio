@@ -1,357 +1,175 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Explore the portfolio of Hanzala Chaudary, a Chemical Engineering undergraduate at UET Lahore, featuring industrial experience, engineering projects, and technical skills.">
-    <meta name="author" content="Hanzala Chaudary">
-    <meta name="robots" content="index, follow">
-
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Hanzala Chaudary | Chemical Engineering Portfolio">
-    <meta property="og:description" content="Chemical Engineering undergraduate at UET Lahore. Explore my engineering projects, industrial experience, and technical skills.">
-
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Hanzala Chaudary | Chemical Engineering Portfolio">
-    <meta name="twitter:description" content="Explore my chemical engineering projects, industrial experience, and technical skills.">
-
-    <meta name="theme-color" content="#faf8f2">
-
-    <title>Hanzala Chaudary | Chemical Engineering Portfolio</title>
-
-    <link rel="stylesheet" href="style.css">
-    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
-    <script src="script.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hanzala Chaudary — final-year Chemical Engineering student at UET Lahore. Applied machine learning, process design, instrumentation, industrial experience and education.">
+  <meta name="theme-color" content="#0c1118">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hanzala Chaudary | Engineering × Applied ML">
+  <meta property="og:description" content="Chemical engineering, applied machine learning and hands-on engineering projects.">
+  <meta property="og:image" content="https://hanzala-chaudary.github.io/portfolio/pfp.webp">
+  <link rel="canonical" href="https://hanzala-chaudary.github.io/portfolio/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title>Hanzala Chaudary | Engineering × Applied ML</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-
-    <!-- NAVIGATION -->
-    <nav class="site-nav" aria-label="Main navigation">
-
-        <div class="nav-links" id="mobile-navigation">
-            <a href="#about">About</a>
-            <a href="#education">Education</a>
-            <a href="#experience">Experience</a>
-            <a href="#projects">Projects</a>
-            <a href="#technical-skills">Technical Skills</a>
-            <a href="#certifications">Certifications</a>
-            <a href="#contact">Contact</a>
-        </div>
-
-        <div class="nav-actions">
-            <button
-                id="theme-toggle"
-                type="button"
-                aria-label="Switch to dark mode"
-                aria-pressed="false">
-                <i data-lucide="moon" aria-hidden="true"></i>
-            </button>
-
-            <button
-                id="menu-toggle"
-                type="button"
-                aria-label="Open navigation menu"
-                aria-expanded="false"
-                aria-controls="mobile-navigation">
-                <i data-lucide="menu" aria-hidden="true"></i>
-            </button>
-        </div>
-
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="header">
+  <div class="nav-wrap">
+    <a class="brand" href="#top" aria-label="Hanzala Chaudary, home"><span class="brand-mark">HC<span>.</span></span><span class="brand-word">HANZALA<br>CHAUDARY</span></a>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="nav-links"><span class="menu-bars" aria-hidden="true"><i></i><i></i></span><span class="menu-label">Menu</span></button>
+    <nav id="nav-links" class="nav-links" aria-label="Main navigation">
+      <a href="#projects">Work</a><a href="#experience">Experience</a><a href="#technical-skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      <a class="nav-resume" href="resume.pdf" target="_blank" rel="noopener noreferrer">Résumé <span aria-hidden="true">↗</span></a>
     </nav>
+  </div>
+</header>
+<main id="main" class="site-main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <div class="intro-eyebrow"><span class="status-dot"></span> FINAL-YEAR ENGINEERING STUDENT <span class="eyebrow-separator">/</span> LAHORE, PK</div>
+      <h1 id="hero-title">Hanzala<br>Chaudary<span>.</span></h1>
+      <p class="hero-subtitle">Chemical Engineering <span class="hero-cross">×</span><br>Applied Machine Learning</p>
+      <p class="hero-intro">I’m studying Chemical Engineering at UET Lahore and building practical projects across process design, industrial data, machine learning and instrumentation. I like turning engineering problems into systems that can be understood and tested.</p>
+      <div class="hero-actions"><a class="button button-solid" href="#projects">Explore my work <span aria-hidden="true">↓</span></a><a class="button button-outline" href="resume.pdf" target="_blank" rel="noopener noreferrer">View résumé <span aria-hidden="true">↗</span></a></div>
+      <div class="hero-social"><a href="https://github.com/hanzala-chaudary" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/hanzalachaudary/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="mailto:hanzala6265@gmail.com">Email ↗</a></div>
+    </div>
+    <aside class="hero-aside" aria-label="Profile and highlights">
+      <div class="portrait-panel"><div class="portrait-code"><span>PROFILE<span class="portrait-code-separator"> / </span>01</span><span>EST. 2027</span></div><img src="pfp.webp" alt="Portrait of Hanzala Chaudary" width="420" height="420" decoding="async" fetchpriority="high"><div class="portrait-label"><div><span class="mini-label">BASED IN</span><strong>Lahore, Pakistan</strong></div><span class="portrait-cross" aria-hidden="true">✳</span></div></div>
+      <div class="hero-facts"><div><strong>6<span> wk</span></strong><span>Industrial internship</span></div><div><strong>08</strong><span>Featured projects</span></div><div><strong>2027</strong><span>Expected graduation</span></div></div>
+    </aside>
+  </section>
+  <section class="about-band" id="about" aria-labelledby="about-title">
+    <div class="about-title"><span class="section-index">01 / ABOUT</span><h2 id="about-title">Built on engineering.<br><span>Expanded through code.</span></h2></div>
+    <div class="about-copy"><p>My engineering background helps me think in systems: what comes in, what changes, what comes out, and how to verify it. I’ve explored flexible-packaging production at Packages Convertors, modeled turbine emissions, designed process equipment and built a physical mist detection prototype.</p><p>Alongside my studies, I teach mathematics and computer science at an academy for Grades 9–11. I am interested in process engineering, applied ML, instrumentation and engineering-oriented software.</p></div>
+  </section>
 
-    <!-- HERO -->
-    <header>
-        <section id="hero-section">
+  <section class="work-section section" id="projects" aria-labelledby="projects-title">
+    <div class="section-heading"><div><span class="section-index">02 / SELECTED WORK</span><h2 id="projects-title">Projects<span class="heading-dot">.</span></h2><p>From process calculations to deployable software and working hardware.</p></div><div class="section-side"><span>08 PROJECTS</span><span>ENGINEERING / TECH / COMMUNITY</span></div></div>
+    <div class="filter-toolbar"><div class="filters" role="group" aria-label="Filter projects"><button type="button" aria-pressed="true" data-filter="all">All work</button><button type="button" aria-pressed="false" data-filter="engineering">Engineering</button><button type="button" aria-pressed="false" data-filter="ml">ML &amp; web</button><button type="button" aria-pressed="false" data-filter="hardware">Hardware</button><button type="button" aria-pressed="false" data-filter="education">Community</button></div><span class="filter-count" aria-live="polite" id="filter-count">Showing 8 projects</span></div>
+    <noscript><p class="noscript-note">JavaScript is off. All eight projects and their case studies are still available; visual controls are illustrative.</p></noscript>
+    <div class="project-grid" id="project-grid">
+    <article class="project-card flagship" data-categories="ml engineering" id="project-turbine">
+  <div class="project-visual turbine-visual"><div class="visual-kicker"><span class="signal-dot"></span> DATA → MODELS → EMISSIONS <span class="visual-index">SYS.01</span></div><svg class="turbine-svg" viewBox="0 0 640 256" role="img" aria-label="Conceptual gas turbine diagram with intake, compressor, combustor, turbine and exhaust">
+<defs><pattern id="tgrid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#597d86" stroke-opacity=".16" stroke-width="1"/></pattern><linearGradient id="housing" x1="0" x2="1"><stop stop-color="#1a3c46"/><stop offset="1" stop-color="#15252e"/></linearGradient><marker id="tarrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#76e6d0"/></marker></defs><rect width="640" height="256" fill="url(#tgrid)"/><g stroke="#315762" fill="url(#housing)" stroke-width="1.5"><path d="M44 82L135 82 188 110 282 110 302 83 371 83 401 111 499 111 590 72V186L499 157 401 157 371 184 302 184 282 157 188 157 135 185 44 185Z"/><path d="M151 98L200 113 282 113V154L200 154 151 170Z"/><path d="M397 113L488 113 537 91V176L488 155 397 155Z"/></g><path d="M49 134H578" stroke="#76e6d0" stroke-width="2" stroke-dasharray="7 7" marker-end="url(#tarrow)" opacity=".75"/><g fill="#7adbd0" fill-opacity=".4" stroke="#8df2df" stroke-width="1.5"><path d="M179 107l17 54M205 113l13 42M229 114l12 39M254 114l12 40"/><path d="M420 113l-14 43M449 113l-17 43M481 113l-21 47M506 109l-23 57"/></g><g fill="#ffba7c" stroke="#ffcc8f"><path d="M322 146Q306 131 326 116q-4 13 8 16 4-9 12-17 12 17 3 29-12 13-27 2z" opacity=".95"/></g><g fill="#a6b9c4" font-size="10" font-family="system-ui" text-anchor="middle"><text x="95" y="65">INTAKE</text><text x="221" y="93">COMPRESSOR</text><text x="337" y="64" fill="#ffd1a3">COMBUSTOR</text><text x="465" y="93">TURBINE</text><text x="559" y="63">EXHAUST</text></g><g fill="#78e1d1" stroke="#78e1d1" font-size="10" font-family="system-ui"><circle cx="216" cy="179" r="3"/><path d="M216 179v32h-72" stroke-width="1" fill="none"/><text x="64" y="215" stroke="none">OPERATING SENSORS</text><circle cx="550" cy="179" r="3"/><path d="M550 179v32h28" stroke-width="1" fill="none"/><text x="497" y="232" stroke="none">CO / NOx</text></g><text x="21" y="245" fill="#7e9aa7" font-size="9" font-family="monospace">CONCEPTUAL SYSTEM VIEW • NOT TO SCALE</text></svg><div class="model-panel"><div class="model-toolbar"><p class="mini-label">RETROSPECTIVE MODEL LENS</p><div class="segmented model-options" role="group" aria-label="Select model for retrospective metrics"><button type="button" data-model="linear" aria-pressed="false">Linear</button><button type="button" data-model="xgb" aria-pressed="true">XGBoost</button><button type="button" data-model="history" aria-pressed="false">History-assisted</button></div></div><div class="model-metrics" aria-live="polite" aria-atomic="true"><span><span class="metric-label">CO R²</span><strong id="co-r2">0.4808</strong></span><span><span class="metric-label">NOx R²</span><strong id="nox-r2">0.3391</strong></span><p id="model-note">Sensor-only model • nine current measurements and derived features</p></div><p class="model-caveat">Same eligible 2015 records (n = 7,360); previously inspected retrospective evaluation, not an untouched holdout. <a href="https://github.com/hanzala-chaudary/TurbineIQ#model-comparison" target="_blank" rel="noopener noreferrer">Source ↗</a></p></div></div>
+  <div class="project-copy">
+    <div class="project-meta"><span class="project-type">Applied ML · Flagship</span><span class="project-no">01</span></div>
+    <h3>TurbineIQ</h3><p class="project-desc">Gas turbine emissions estimation from historical operating data, with a model-comparison and diagnostic interface.</p>
+    <div class="flagship-links"><a class="flagship-source" href="https://github.com/hanzala-chaudary/TurbineIQ" target="_blank" rel="noopener noreferrer">GitHub repository <span aria-hidden="true">↗</span></a><a class="flagship-source" href="https://turbineiq.streamlit.app/" target="_blank" rel="noopener noreferrer">Live engineering demo <span aria-hidden="true">↗</span></a></div><p class="demo-note">Streamlit may need a moment to wake from inactivity.</p><div class="project-stats"><div><strong>36,733</strong><span>historical observations</span></div><div><strong>9</strong><span>operating measurements</span></div><div><strong>2</strong><span>emission outputs</span></div></div>
+    <ul class="tags" aria-label="Tools and context"><li>Python</li><li>Streamlit</li><li>scikit-learn</li><li>XGBoost</li><li>Regression</li></ul>
+    <details class="case" id="case-turbine"><summary><span>Explore case study</span><span class="case-arrow" aria-hidden="true">↗</span></summary><div class="case-body"><div><h4>Challenge</h4><p>Compare ways to estimate CO and NOx concentrations (mg/m³) from gas turbine operating measurements using 2011–2015 historical data.</p></div><div><h4>Approach</h4><p>Co-developed the university prototype. Compared Linear Regression and XGBoost using current inputs, with History-Assisted Histogram Gradient Boosting for monitoring. The latter also receives 24 earlier sensor and measured-emission records.</p></div><div><h4>Deliverable</h4><p>Two Streamlit editions with operating-input controls, model comparisons, historical examples, CSV inputs, diagnostics and exports. Repository includes research notes, fitted model artifacts and reproduction instructions.</p></div><div><h4>Limitations</h4><p>History-assisted results are not directly comparable to sensor-only prediction as a standalone forecast; earlier measured emissions are additional information. 2015 was previously inspected. This is an educational prototype, not validated for plant control or regulatory compliance.</p></div><div class="case-links"><a class="button button-solid button-sm" href="https://github.com/hanzala-chaudary/TurbineIQ" target="_blank" rel="noopener noreferrer">View GitHub repository <span aria-hidden="true">↗</span></a><a href="https://github.com/hanzala-chaudary/TurbineIQ/blob/main/docs/RESEARCH_NOTES.md" target="_blank" rel="noopener noreferrer">Research notes ↗</a></div></div></details>
+  </div>
+</article>
+<article class="project-card " data-categories="hardware engineering" id="project-mist">
+  <div class="project-visual mist-visual"><svg viewBox="0 0 380 172" role="img" aria-label="Illustrative mist detection chamber, infrared sensor, fan and Arduino">
+<defs><pattern id="mgrid" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M17 0H0V17" fill="none" stroke="#80afbb" stroke-opacity=".10"/></pattern></defs><rect width="380" height="172" fill="url(#mgrid)"/><rect x="44" y="35" width="209" height="111" rx="12" stroke="#73929c" stroke-width="1.5" fill="#12252e"/><path d="M53 50h189M53 132h189" stroke="#315461" stroke-dasharray="4 5"/><g class="mist-cloud" fill="#91c9d7" opacity=".13"><ellipse cx="120" cy="111" rx="53" ry="18"/><ellipse cx="163" cy="87" rx="55" ry="27"/><ellipse cx="190" cy="112" rx="47" ry="21"/></g><rect x="110" y="127" width="64" height="9" rx="3" fill="#557b85"/><path d="M141 128Q130 114 140 103m9 25Q163 115 153 102" stroke="#9ccad4" stroke-width="2" fill="none"/><g stroke="#7fe6d1"><rect x="25" y="76" width="20" height="28" rx="4" fill="#163744"/><circle cx="40" cy="90" r="3" fill="#7fe6d1"/><path d="M46 90h206" stroke-dasharray="5 6" stroke-width="1.5" class="mist-beam"/></g><circle cx="150" cy="35" r="17" fill="#243e49" stroke="#7496a0"/><g fill="#a7c4ca"><path d="M150 34Q133 34 140 25Q147 20 153 31M151 35Q155 51 162 41Q167 33 154 32M150 36Q144 45 139 40Q135 34 147 32"/></g><rect x="278" y="45" width="80" height="34" rx="4" fill="#0b1a20" stroke="#52828b"/><text x="318" y="65" fill="#8be3cc" font-family="monospace" font-size="9" text-anchor="middle">OLED</text><rect x="283" y="105" width="70" height="28" rx="5" fill="#25505a" stroke="#72bead"/><text x="318" y="122" fill="#c2e5da" font-family="monospace" text-anchor="middle" font-size="8">NANO</text><path d="M253 90H270V119H283M270 90V62h8" stroke="#82c7b4" stroke-width="1.2" fill="none" stroke-dasharray="4 4"/><text x="20" y="119" fill="#b6d7dc" font-size="9" font-family="system-ui">IR</text><text x="171" y="17" fill="#91aab5" font-size="9" font-family="system-ui">Manual exhaust</text><text x="15" y="160" fill="#859ca7" font-size="8" font-family="monospace">ILLUSTRATIVE HARDWARE LAYOUT</text></svg><div class="mist-panel"><div class="mist-status"><span class="mist-indicator" aria-hidden="true"></span><div><span class="mini-label">DETECTION STATE</span><strong id="mist-state" aria-live="polite">CLEAR</strong></div><span id="alarm-state">ALARM OFF</span></div><div class="segmented mist-options" role="group" aria-label="Illustrate mist monitoring state"><button type="button" data-mist="clear" aria-pressed="true">Clear</button><button type="button" data-mist="detected" aria-pressed="false">Introduce mist</button></div><p class="illustration-note">State illustration, not live sensor readings.</p></div></div>
+  <div class="project-copy">
+    <div class="project-meta"><span class="project-type">Hardware · Prototype</span><span class="project-no">02</span></div>
+    <h3>Optical Mist Detection</h3><p class="project-desc">An Arduino Nano prototype that detects mist, announces the state and activates an audible alarm.</p>
+    
+    <ul class="tags" aria-label="Tools and context"><li>Arduino Nano</li><li>IR sensor</li><li>OLED</li><li>Alarm logic</li></ul>
+    <details class="case" id="case-mist"><summary><span>Explore case study</span><span class="case-arrow" aria-hidden="true">↗</span></summary><div class="case-body"><div><h4>Problem</h4><p>Build a simple, functional optical system showing detection and warning in a controlled mist chamber.</p></div><div><h4>Method</h4><p>Integrated IR sensing, a digital input, OLED status display, transistor-driven audible alarm and detection logic using an Arduino Nano.</p></div><div><h4>Demonstration</h4><p>Tested mist accumulation, alarm activation and chamber clearing with a manually controlled exhaust fan. The fan was manual, not automatically actuated. The prototype was an educational demonstration, not a calibrated industrial safety device.</p></div></div></details>
+  </div>
+</article>
+<article class="project-card " data-categories="engineering" id="project-fyp">
+  <div class="project-visual fyp-visual"><svg viewBox="0 0 380 168" role="img" aria-label="Illustrative planned formulation matrix: fish scales versus APP with rice husk support">
+<g font-family="system-ui" font-size="11" fill="#b8cad0"><text x="25" y="30">FISH-SCALE SERIES</text><text x="25" y="90">APP SERIES</text></g><g transform="translate(25 42)" stroke="#8cd9a8" fill="#244c3f"><rect width="42" height="27" rx="4"/><rect x="50" width="42" height="27" rx="4"/><rect x="100" width="42" height="27" rx="4"/><rect x="150" width="42" height="27" rx="4"/><rect x="200" width="42" height="27" rx="4"/><rect x="250" width="42" height="27" rx="4"/></g><g transform="translate(25 102)" stroke="#e0b792" fill="#473d32"><rect width="42" height="27" rx="4"/><rect x="50" width="42" height="27" rx="4"/><rect x="100" width="42" height="27" rx="4"/><rect x="150" width="42" height="27" rx="4"/><rect x="200" width="42" height="27" rx="4"/><rect x="250" width="42" height="27" rx="4"/></g><g font-family="monospace" font-size="10" text-anchor="middle" fill="#d7ebdb"><text x="46" y="59">A0</text><text x="96" y="59">A1</text><text x="146" y="59">A2</text><text x="196" y="59">A3</text><text x="246" y="59">A4</text><text x="296" y="59">A5</text><text x="46" y="119" fill="#f6dfc7">B0</text><text x="96" y="119" fill="#f6dfc7">B1</text><text x="146" y="119" fill="#f6dfc7">B2</text><text x="196" y="119" fill="#f6dfc7">B3</text><text x="246" y="119" fill="#f6dfc7">B4</text><text x="296" y="119" fill="#f6dfc7">B5</text></g><text x="25" y="149" fill="#92a4a9" font-family="monospace" font-size="10">12 FORMULATIONS × 3 SPECIMENS • PLANNED</text></svg></div>
+  <div class="project-copy">
+    <div class="project-meta"><span class="project-type">Research · In progress</span><span class="project-no">03</span></div>
+    <h3>Flame-retardant PPRC Composites</h3><p class="project-desc">Comparing fish scales and ammonium polyphosphate as fire-retardant additives, with rice husk support.</p>
+    <div class="small-stat"><strong>12</strong> formulations <span>·</span> <strong>36</strong> planned specimens</div>
+    <ul class="tags" aria-label="Tools and context"><li>PPRC</li><li>Experimental design</li><li>Polymers</li><li>Materials</li></ul>
+    <details class="case" id="case-fyp"><summary><span>Explore case study</span><span class="case-arrow" aria-hidden="true">↗</span></summary><div class="case-body"><div><h4>Research question</h4><p>Compare fire performance and mechanical properties of polypropylene random copolymer (PPRC) composites using fish-scale and APP additives with rice husk.</p></div><div><h4>Experimental plan</h4><p>Two six-formulation series (A0–A5 and B0–B5), with three specimens per formulation. Planned comparative testing of fire and mechanical properties.</p></div><div><h4>Status</h4><p>Team final-year project is ongoing. Planned sequence: material preparation, fabrication, then comparative fire and mechanical testing. Matrix represents planned specimens, not completed tests or measured results.</p></div></div></details>
+  </div>
+</article>
+<article class="project-card " data-categories="engineering" id="project-hx">
+  <div class="project-visual hx-visual"><svg viewBox="0 0 380 165" role="img" aria-label="Conceptual shell-and-tube heat exchanger with two separate counterflow paths"><defs><marker id="hxcold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7fd5ee"/></marker><marker id="hxhot" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f7b07c"/></marker></defs><rect x="65" y="47" width="244" height="78" rx="39" fill="#1c323c" stroke="#9aadb5" stroke-width="1.5"/><path d="M91 49v75m191-75v75" stroke="#63808b" stroke-width="1.5"/><g stroke="#f7b07c" stroke-width="3" fill="none"><path d="M22 77h309" marker-end="url(#hxhot)"/><path d="M48 88h271" opacity=".65"/><path d="M48 99h271" opacity=".65"/></g><path d="M260 25v34H128v53h-22V142" stroke="#7fd5ee" stroke-width="3" fill="none" marker-end="url(#hxcold)"/><g fill="#b6ced6" font-size="11" font-family="system-ui"><text x="274" y="26">Shell side</text><text x="22" y="66" fill="#fbba91">Tube side</text><text x="142" y="142" fill="#8cdcf0">Separate flow paths</text></g></svg></div>
+  <div class="project-copy">
+    <div class="project-meta"><span class="project-type">Process design · Calculation</span><span class="project-no">04</span></div>
+    <h3>Shell-and-Tube Heat Exchanger</h3><p class="project-desc">Thermal sizing, pressure-drop assessment and preliminary cost estimation using D.Q. Kern’s method.</p>
+    
+    <ul class="tags" aria-label="Tools and context"><li>Python</li><li>Excel</li><li>Thermal design</li><li>3D modeling</li></ul>
+    <details class="case" id="case-hx"><summary><span>Explore case study</span><span class="case-arrow" aria-hidden="true">↗</span></summary><div class="case-body"><div><h4>Design challenge</h4><p>Size shell-and-tube equipment around thermal duty and fluid-flow constraints.</p></div><div><h4>Method</h4><p>Applied D.Q. Kern’s method to thermal sizing, pressure drop and cost estimation with Python/Excel engineering calculations.</p></div><div><h4>Deliverable</h4><p>The design work included 3D equipment modeling. The flow graphic is conceptual, not a rendering of the actual CAD.</p></div></div></details>
+  </div>
+</article>
+<article class="project-card " data-categories="engineering" id="project-tank">
+  <div class="project-visual tank-visual"><svg viewBox="0 0 380 158" role="img" aria-label="Illustrative cylindrical storage tank showing capacity and wall thickness"><g fill="none" stroke="#9fb7bd" stroke-width="1.6"><path d="M110 39v83c0 26 104 26 104 0V39"/><ellipse cx="162" cy="39" rx="52" ry="18"/><path d="M110 122c0-26 104-26 104 0" stroke-dasharray="4 5" opacity=".5"/><path d="M162 21v119" stroke-dasharray="4 5" opacity=".5"/></g><path d="M111 91v31c0 25 102 25 102 0V91" fill="#465d72" fill-opacity=".7"/><ellipse cx="162" cy="91" rx="51" ry="16" fill="#6e8da2" opacity=".7"/><path d="M223 40h18v102h-18M241 90h30M104 40H77v102h27" stroke="#91c5e0" stroke-width="1.2" fill="none"/><g fill="#a9c8d3" font-family="monospace" font-size="10"><text x="276" y="93">Height</text><text x="25" y="94">Volume</text><text x="221" y="24">Wall / stress</text><path d="M230 27l-18 16" stroke="#91c5e0" fill="none"/></g><text x="16" y="153" fill="#91a7b3" font-family="monospace" font-size="8">CONCEPTUAL VESSEL GEOMETRY</text></svg></div>
+  <div class="project-copy">
+    <div class="project-meta"><span class="project-type">Mechanical design · Calculation</span><span class="project-no">05</span></div>
+    <h3>Ceramic Slurry Storage Tank</h3><p class="project-desc">Storage capacity, wall thickness, operating pressure and material stress calculations.</p>
+    
+    <ul class="tags" aria-label="Tools and context"><li>Equipment sizing</li><li>Mechanical design</li><li>Calculations</li></ul>
+    <details class="case" id="case-tank"><summary><span>Explore case study</span><span class="case-arrow" aria-hidden="true">↗</span></summary><div class="case-body"><div><h4>Design challenge</h4><p>Develop capacity and mechanical design calculations for storage of ceramic slurry.</p></div><div><h4>Method</h4><p>Calculated required storage capacity, operating pressure, vessel wall thickness and material stress.</p></div><div><h4>Deliverable</h4><p>Academic storage-tank design calculations; schematic illustrates geometry, not an as-built vessel.</p></div></div></details>
+  </div>
+</article>
+<article class="project-card " data-categories="engineering" id="project-soap">
+  <div class="project-visual soap-visual"><svg viewBox="0 0 380 158" role="img" aria-label="Waste cooking oil, saponification and soap testing process illustration"><g font-family="system-ui" font-size="10" text-anchor="middle" fill="#c8d7d5"><text x="72" y="126">Waste oil</text><text x="190" y="126">Saponification</text><text x="307" y="126">Quality checks</text></g><g fill="#243b37" stroke="#8dbca7" stroke-width="1.5"><rect x="25" y="27" width="94" height="82" rx="10"/><rect x="143" y="27" width="94" height="82" rx="10"/><rect x="261" y="27" width="94" height="82" rx="10"/></g><g fill="#b9bc75" stroke="#d0cf8a"><path d="M59 44h24v11l8 9v31H51V64l8-9z" fill-opacity=".65"/><path d="M54 77H88" stroke-width="1"/></g><path d="M176 45v16l-11 29q-2 7 7 7h34q9 0 7-7l-11-29V45" stroke="#8fe1ca" stroke-width="2" fill="none"/><path d="M171 81h37l4 10q1 4-5 4h-34q-7 0-6-4z" fill="#72cbb4" fill-opacity=".65"/><g fill="#9cc9a8" stroke="#c0e0bf"><rect x="284" y="62" width="46" height="30" rx="8" transform="rotate(-10 307 77)"/><path d="M293 70q15-9 23 5" fill="none"/></g><path d="M124 68h14m-3-4l5 4-5 4M242 68h14m-3-4l5 4-5 4" stroke="#8dbca7" stroke-width="1.6" fill="none"/></svg></div>
+  <div class="project-copy">
+    <div class="project-meta"><span class="project-type">Manufacturing · Sustainability</span><span class="project-no">06</span></div>
+    <h3>Eco-Friendly Soap Manufacturing</h3><p class="project-desc">Converting waste cooking oil into soap through a designed batch saponification process.</p>
+    
+    <ul class="tags" aria-label="Tools and context"><li>Saponification</li><li>Batch process</li><li>Product evaluation</li></ul>
+    <details class="case" id="case-soap"><summary><span>Explore case study</span><span class="case-arrow" aria-hidden="true">↗</span></summary><div class="case-body"><div><h4>Challenge</h4><p>Explore waste cooking oil as a feedstock for soap production.</p></div><div><h4>Method</h4><p>Designed a batch saponification process and optimized reactant ratios within the academic project.</p></div><div><h4>Evaluation</h4><p>Evaluated pH, lather formation and hardness. No unverified numerical results are presented.</p></div></div></details>
+  </div>
+</article>
+<article class="project-card " data-categories="education" id="project-career">
+  <div class="project-visual career-visual"><svg viewBox="0 0 380 146" role="img" aria-label="Two organized career awareness seminars, illustrated as audience and speaker event cards"><g fill="#243b46" stroke="#648c9d"><rect x="25" y="20" width="142" height="101" rx="10"/><rect x="214" y="20" width="142" height="101" rx="10"/></g><g font-family="system-ui" font-weight="600" font-size="12" fill="#edf5f6"><text x="40" y="43">Session 01</text><text x="230" y="43">Session 02</text></g><g fill="#8cd5cf" opacity=".9"><circle cx="96" cy="67" r="10"/><path d="M77 99q0-18 19-18t19 18z"/><circle cx="285" cy="67" r="10"/><path d="M266 99q0-18 19-18t19 18z"/></g><g fill="#7895a2"><circle cx="55" cy="81" r="7"/><path d="M41 104q0-13 14-13t14 13z"/><circle cx="137" cy="81" r="7"/><path d="M123 104q0-13 14-13t14 13z"/><circle cx="244" cy="81" r="7"/><path d="M230 104q0-13 14-13t14 13z"/><circle cx="326" cy="81" r="7"/><path d="M312 104q0-13 14-13t14 13z"/></g><path d="M176 72h28" stroke="#8cd5cf" stroke-dasharray="4 4"/></svg></div>
+  <div class="project-copy">
+    <div class="project-meta"><span class="project-type">Community · Leadership</span><span class="project-no">07</span></div>
+    <h3>Career Awareness Seminars</h3><p class="project-desc">Two career-awareness seminars for junior engineering students.</p>
+    
+    <ul class="tags" aria-label="Tools and context"><li>Event coordination</li><li>Communication</li><li>Education</li></ul>
+    <details class="case" id="case-career"><summary><span>Explore case study</span><span class="case-arrow" aria-hidden="true">↗</span></summary><div class="case-body"><div><h4>Objective</h4><p>Help junior engineering students explore career paths and professional development.</p></div><div><h4>Contribution</h4><p>Organized two career-awareness seminars, supporting online arrangements, participant communication and invited-speaker engagement.</p></div></div></details>
+  </div>
+</article>
+<article class="project-card " data-categories="ml" id="project-portfolio">
+  <div class="project-visual portfolio-visual"><svg viewBox="0 0 380 158" role="img" aria-label="Illustrative desktop and mobile responsive portfolio layouts"><rect x="26" y="20" width="266" height="117" rx="8" fill="#192934" stroke="#88a1b4"/><circle cx="39" cy="32" r="2.5" fill="#ffb591"/><circle cx="48" cy="32" r="2.5" fill="#e6c58a"/><circle cx="57" cy="32" r="2.5" fill="#83dbc3"/><path d="M26 40h266" stroke="#88a1b4" stroke-opacity=".45"/><rect x="44" y="53" width="124" height="9" rx="3" fill="#a4e5d4"/><rect x="44" y="69" width="91" height="5" rx="2" fill="#6f8695"/><rect x="44" y="82" width="55" height="12" rx="4" fill="#568c85"/><g fill="#284a51" stroke="#426a79"><rect x="44" y="103" width="100" height="21" rx="4"/><rect x="152" y="103" width="52" height="21" rx="4"/><rect x="212" y="103" width="60" height="21" rx="4"/></g><rect x="200" y="52" width="70" height="42" rx="5" fill="#416977"/><rect x="285" y="40" width="67" height="108" rx="8" fill="#14252e" stroke="#8aa3b9"/><rect x="292" y="50" width="53" height="6" rx="3" fill="#a4e5d4"/><rect x="292" y="61" width="42" height="5" rx="2" fill="#6f8695"/><g fill="#284a51" stroke="#426a79"><rect x="292" y="74" width="53" height="27" rx="4"/><rect x="292" y="105" width="53" height="27" rx="4"/></g><path d="M313 142h10" stroke="#90a7b6" stroke-linecap="round"/><text x="26" y="153" fill="#8ba6b1" font-family="monospace" font-size="8">RESPONSIVE DESIGN CONCEPT</text></svg></div>
+  <div class="project-copy">
+    <div class="project-meta"><span class="project-type">Web · Portfolio</span><span class="project-no">08</span></div>
+    <h3>Responsive Engineering Portfolio</h3><p class="project-desc">A responsive HTML, CSS and JavaScript website that presents engineering work and technical experience.</p>
+    
+    <ul class="tags" aria-label="Tools and context"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub Pages</li></ul>
+    <details class="case" id="case-portfolio"><summary><span>Explore case study</span><span class="case-arrow" aria-hidden="true">↗</span></summary><div class="case-body"><div><h4>Objective</h4><p>Present academic projects, industrial experience and skills in a clear, responsive format.</p></div><div><h4>Implementation</h4><p>Static HTML/CSS/JavaScript architecture hosted with GitHub Pages. Responsive layout, semantic structure and project navigation.</p></div><div><h4>Deliverable</h4><p>This website and its public source repository.</p></div><div class="case-links"><a href="https://github.com/hanzala-chaudary/portfolio" target="_blank" rel="noopener noreferrer">View source ↗</a></div></div></details>
+  </div>
+</article>
+    </div>
+  </section>
 
-            <div class="hero-text">
-                <h1>Hanzala Chaudary</h1>
+  <section class="section experience-section" id="experience" aria-labelledby="experience-title">
+    <div class="section-heading"><div><span class="section-index">03 / EXPERIENCE</span><h2 id="experience-title">Where I've worked<span class="heading-dot">.</span></h2><p>Industrial learning and hands-on classroom experience.</p></div></div>
+    <div class="experience-list">
+      <article class="experience-item"><div class="timeline-meta"><span class="time-dot" aria-hidden="true"></span><p>NOV 2026 — PRESENT</p><span class="experience-badge">Teaching</span></div><div class="experience-main"><h3>Academy Teacher</h3><p class="role-label">Mathematics &amp; Computer Science (Grades 9–11)</p><p>Teach secondary-level mathematics and computer science, explain concepts clearly and guide students through problem-solving exercises.</p></div></article>
+      <article class="experience-item industrial"><div class="timeline-meta"><span class="time-dot" aria-hidden="true"></span><p>JUL — SEP 2026</p><span class="experience-badge">Industrial internship · 6 weeks</span></div><div class="experience-main"><h3>Packages Convertors Limited</h3><p class="role-label">Production Intern, Lamination</p><p>Explored flexible-packaging manufacturing and multilayer lamination production workflows, with exposure to quality and process controls.</p><div class="experience-stats"><div><strong>08</strong><span>Industrial machines studied</span></div><div><strong>04</strong><span>Process parameters evaluated</span></div><div><strong>02</strong><span>Adhesive technologies compared</span></div></div><ul class="experience-points"><li>Studied coat weight, nip pressure, web tension and line speed in relation to lamination quality and process stability.</li><li>Compared solvent-based and solventless adhesives and examined production changeovers, splicing and quality inspection.</li><li>Gained exposure to 5S, World Class Manufacturing, autonomous maintenance and HSE practices.</li></ul></div></article>
+    </div>
+  </section>
 
-                <p>Chemical Engineering Undergrad</p>
+  <section class="section skills-section" id="technical-skills" aria-labelledby="skills-title">
+    <div class="section-heading"><div><span class="section-index">04 / SKILLSET</span><h2 id="skills-title">Tools &amp; capabilities<span class="heading-dot">.</span></h2><p>Skills grounded in coursework, projects and industrial exposure.</p></div></div>
+    <div class="skills-grid">
+      <article class="skill-group"><span class="skill-num">01</span><h3>Process engineering</h3><ul><li>Process flow diagrams (PFDs)</li><li>Equipment sizing and thermal design</li><li>Pressure-drop calculations</li><li>Preliminary cost estimation</li><li>Process safety</li></ul></article>
+      <article class="skill-group"><span class="skill-num">02</span><h3>Data &amp; programming</h3><ul><li>Python and Microsoft Excel</li><li>Data preprocessing</li><li>Regression modeling and evaluation</li><li>Streamlit and GitHub</li><li>HTML, CSS and JavaScript</li></ul></article>
+      <article class="skill-group"><span class="skill-num">03</span><h3>Instrumentation</h3><ul><li>Arduino and IR sensors</li><li>Digital inputs and OLED displays</li><li>Alarm logic</li><li>Prototype troubleshooting</li></ul></article>
+      <article class="skill-group"><span class="skill-num">04</span><h3>Manufacturing exposure</h3><ul><li>Flexible packaging and multilayer lamination</li><li>Process parameters and quality inspection</li><li>5S, WCM and HSE exposure</li></ul></article>
+      <article class="skill-group software"><span class="skill-num">05</span><h3>Engineering software</h3><p>Academic use and familiarity</p><ul class="tags" aria-label="Tools and context"><li>Aspen Plus</li><li>MATLAB</li><li>SolidWorks</li><li>ALOHA (familiarity)</li></ul></article>
+      <article class="skill-group languages"><span class="skill-num">06</span><h3>Languages</h3><ul><li>Urdu</li><li>Punjabi</li><li>English (B2, self-assessed)</li></ul></article>
+    </div>
+  </section>
 
-                <p>
-                    I'm a Chemical Engineering undergraduate at UET Lahore
-                    with hands-on industrial exposure to flexible packaging
-                    manufacturing. I'm passionate about process engineering,
-                    equipment design, and applying tools like Python, Excel,
-                    and Aspen Plus to solve real-world engineering challenges.
-                </p>
+  <section class="section learning-section" id="education" aria-labelledby="education-title">
+    <div class="section-heading"><div><span class="section-index">05 / EDUCATION &amp; CREDENTIALS</span><h2 id="education-title">Learning by building<span class="heading-dot">.</span></h2><p>Formal engineering education and additional technical coursework.</p></div></div>
+    <div class="learning-grid">
+      <article class="education-panel"><span class="mini-label">UNIVERSITY EDUCATION</span><h3>University of Engineering &amp; Technology, Lahore</h3><p class="role-label">BSc Chemical Engineering</p><p class="education-dates">2023 — Expected July 2027</p><h4>Selected coursework</h4><ul class="tags" aria-label="Tools and context"><li>Process Design</li><li>Unit Operations</li><li>Heat & Mass Transfer</li><li>Fluid Mechanics</li><li>Thermodynamics</li><li>Reaction Engineering</li><li>Process Safety</li></ul></article>
+      <div class="certificates" id="certifications"><article class="certificate"><span class="cert-mark" aria-hidden="true">↗</span><div><span class="mini-label">COURSERA · OCT 2026</span><h3>Chemical Hazards and Process Safety Specialization</h3><a href="Safety%20Certificate.pdf" target="_blank" rel="noopener noreferrer">View credential (PDF) ↗</a></div></article>
+      <article class="certificate"><span class="cert-mark" aria-hidden="true">↗</span><div><span class="mini-label">MICROSOFT / COURSERA · JUL 2026</span><h3>Microsoft 365 Fundamentals Specialization</h3><a href="365%20Certificate.pdf" target="_blank" rel="noopener noreferrer">View credential (PDF) ↗</a></div></article></div>
+    </div>
+  </section>
 
-                <div class="hero-buttons">
-                    <a href="#projects">View Projects</a>
-                    <a href="resume.pdf" target="_blank" rel="noopener noreferrer">
-                        View Resume
-                    </a>
-                </div>
-            </div>
-
-            <div class="hero-image">
-                <img
-                    src="pfp.webp"
-                    alt="Portrait of Hanzala Chaudary"
-                    width="420"
-                    height="420"
-                    fetchpriority="high"
-                    decoding="async">
-            </div>
-
-        </section>
-    </header>
-
-    <main>
-
-        <!-- ABOUT -->
-        <section id="about">
-            <h2>About Me</h2>
-
-            <p>
-                I'm currently pursuing a Bachelor's degree in Chemical
-                Engineering at the University of Engineering and Technology
-                (UET), Lahore, with an expected graduation in 2027.
-                My academic background includes chemical process design,
-                thermodynamics, heat and mass transfer, fluid mechanics,
-                and reaction engineering. I'm particularly interested in
-                understanding how engineering principles translate into
-                practical industrial applications.
-            </p>
-
-            <p>
-                During my internship at Packages Convertors Limited,
-                I gained exposure to industrial production workflows,
-                multilayer lamination processes, and quality control
-                practices. Beyond industrial training, I've worked on
-                academic projects involving heat exchanger design,
-                equipment sizing, process calculations, and sustainable
-                soap manufacturing. I aim to further develop my technical
-                and analytical skills to pursue opportunities in process
-                engineering, manufacturing, and industrial operations.
-            </p>
-        </section>
-
-        <!-- EDUCATION -->
-        <section id="education">
-            <h2>Education</h2>
-
-            <div class="education-card">
-                <i data-lucide="graduation-cap" aria-hidden="true"></i>
-
-                <h3>University of Engineering &amp; Technology, Lahore</h3>
-
-                <div class="education-details">
-                    <p>Bachelor of Science in Chemical Engineering</p>
-                    <p>2023–2027</p>
-                </div>
-
-                <h4>Relevant Coursework</h4>
-
-                <ul>
-                    <li>Chemical Process Design</li>
-                    <li>Unit Operations</li>
-                    <li>Heat &amp; Mass Transfer</li>
-                    <li>Fluid Mechanics</li>
-                    <li>Thermodynamics</li>
-                    <li>Reaction Engineering</li>
-                    <li>Process Safety &amp; Hazard Analysis</li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- EXPERIENCE -->
-        <section id="experience">
-            <h2>Professional Experience</h2>
-
-            <div class="experience-card">
-                <i data-lucide="briefcase-business" aria-hidden="true"></i>
-
-                <h3>Packages Convertors Limited</h3>
-
-                <div class="experience-details">
-                    <p>Production Intern — Lamination</p>
-                    <p>July – Sep 2026</p>
-                </div>
-
-                <div class="highlights">
-                    <div class="stat-card">
-                        <p class="stat-number">8</p>
-                        <p>Machines Studied</p>
-                    </div>
-
-                    <div class="stat-card">
-                        <p class="stat-number">4</p>
-                        <p>Process Parameters</p>
-                    </div>
-
-                    <div class="stat-card">
-                        <p class="stat-number">2</p>
-                        <p>Adhesive Technologies</p>
-                    </div>
-                </div>
-
-                <div class="responsibilities">
-                    <h3>Key Responsibilities &amp; Learning</h3>
-
-                    <ul>
-                        <li>Industrial machine operations and production workflows</li>
-                        <li>Coat weight, nip pressure, web tension, and line speed</li>
-                        <li>Solvent-based versus solventless lamination</li>
-                        <li>Quality inspection, production changeovers, and HSE practices</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <!-- PROJECTS -->
-        <section id="projects">
-            <h2>Featured Projects</h2>
-
-            <div class="projects-grid">
-
-                <div class="project-card">
-                    <i data-lucide="chart-no-axes-column" aria-hidden="true"></i>
-                    <h3>TurbineIQ</h3>
-                    <p>Python · Machine Learning · Streamlit</p>
-                    <p>Team-built gas turbine emissions prediction and monitoring prototype with model diagnostics.</p>
-                    <a href="https://github.com/hanzala-chaudary/TurbineIQ" target="_blank" rel="noopener noreferrer">
-                        View Project
-                    </a>
-                </div>
-
-                <div class="project-card">
-                    <i data-lucide="thermometer" aria-hidden="true"></i>
-                    <h3>Shell &amp; Tube Heat Exchanger</h3>
-                    <p>Excel · Python · 3D Modeling</p>
-                    <p>Thermal Sizing, Pressure Drop and Cost Estimation</p>
-                </div>
-
-                <div class="project-card">
-                    <i data-lucide="flask-conical" aria-hidden="true"></i>
-                    <h3>Eco-Friendly Soap</h3>
-                    <p>Saponification · Testing</p>
-                    <p>Waste cooking oil converted into soap</p>
-                </div>
-
-                <div class="project-card">
-                    <i data-lucide="cylinder" aria-hidden="true"></i>
-                    <h3>Ceramic Slurry Tank</h3>
-                    <p>Equipment Design</p>
-                    <p>Capacity, Pressure, Thickness and Stress</p>
-                </div>
-
-                <div class="project-card">
-                    <i data-lucide="users" aria-hidden="true"></i>
-                    <h3>Career Awareness</h3>
-                    <p>Community Project</p>
-                    <p>Career seminars for engineering students</p>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- TECHNICAL SKILLS -->
-        <section id="technical-skills">
-            <h2>Technical Skills</h2>
-
-            <div class="skills-grid">
-
-                <div class="skill-card">
-                    <i data-lucide="workflow" aria-hidden="true"></i>
-                    <h3>Process Simulation &amp; Design</h3>
-                    <ul>
-                        <li>Aspen Plus</li>
-                        <li>PFD Development</li>
-                        <li>Equipment Sizing</li>
-                    </ul>
-                </div>
-
-                <div class="skill-card">
-                    <i data-lucide="wrench" aria-hidden="true"></i>
-                    <h3>Engineering Software</h3>
-                    <ul>
-                        <li>MATLAB</li>
-                        <li>SOLIDWORKS</li>
-                        <li>ALOHA</li>
-                    </ul>
-                </div>
-
-                <div class="skill-card">
-                    <i data-lucide="chart-no-axes-column" aria-hidden="true"></i>
-                    <h3>Programming &amp; Data Analysis</h3>
-                    <ul>
-                        <li>Python</li>
-                        <li>Microsoft Excel</li>
-                    </ul>
-                </div>
-
-                <div class="skill-card">
-                    <i data-lucide="code-2" aria-hidden="true"></i>
-                    <h3>Web Development</h3>
-                    <ul>
-                        <li>HTML</li>
-                        <li>CSS</li>
-                        <li>JavaScript</li>
-                    </ul>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- CERTIFICATIONS -->
-        <section id="certifications">
-            <h2>Certifications</h2>
-
-            <div class="cert-grid">
-
-                <div class="cert-card">
-                    <i data-lucide="shield-check" aria-hidden="true"></i>
-                    <h3>Chemical Hazard and Process Safety Specialization</h3>
-                    <p>Coursera · October 2026</p>
-                    <a href="Safety Certificate.pdf" target="_blank" rel="noopener noreferrer">
-                        View Credential
-                    </a>
-                </div>
-
-                <div class="cert-card">
-                    <i data-lucide="award" aria-hidden="true"></i>
-                    <h3>Microsoft 365 Fundamental Specialization</h3>
-                    <p>Microsoft · Coursera · July 2026</p>
-                    <a href="365 Certificate.pdf" target="_blank" rel="noopener noreferrer">
-                        View Credential
-                    </a>
-                </div>
-
-            </div>
-        </section>
-
-    </main>
-
-    <!-- CONTACT -->
-    <footer id="contact">
-        <h2>Let's Connect</h2>
-
-        <p>
-            Interested in collaborating or discussing engineering
-            opportunities? Feel free to reach out.
-        </p>
-
-        <div class="contact-links">
-            <a href="mailto:hanzala6265@gmail.com">Email</a>
-            <a href="https://github.com/hanzala-chaudary"
-               target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a href="https://www.linkedin.com/in/hanzalachaudary/"
-               target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        </div>
-
-        <p class="copyright">
-            &copy; 2026 Hanzala Chaudary. All rights reserved.
-        </p>
-    </footer>
-
-    <!-- BACK TO TOP -->
-    <button id="back-to-top" type="button" aria-label="Back to top">
-        <i data-lucide="arrow-up" aria-hidden="true"></i>
-    </button>
-
+  <section class="contact-section" id="contact" aria-labelledby="contact-title"><div class="contact-content"><span class="section-index">06 / CONTACT</span><h2 id="contact-title">Let's build<br>something useful<span>.</span></h2><p>Open to engineering internships, research collaboration and applied technology opportunities. Available for remote part-time work; timing can be discussed.</p><a class="button button-solid" href="mailto:hanzala6265@gmail.com">Get in touch <span aria-hidden="true">↗</span></a></div><div class="contact-panel"><a href="mailto:hanzala6265@gmail.com"><span>Email</span><strong>hanzala6265@gmail.com</strong><span aria-hidden="true">↗</span></a><a href="https://github.com/hanzala-chaudary" target="_blank" rel="noopener noreferrer"><span>GitHub</span><strong>@hanzala-chaudary</strong><span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/hanzalachaudary/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><strong>Hanzala Chaudary</strong><span aria-hidden="true">↗</span></a><a href="resume.pdf" target="_blank" rel="noopener noreferrer"><span>Résumé</span><strong>View PDF</strong><span aria-hidden="true">↗</span></a></div></section>
+</main>
+<footer class="footer"><span>© 2026 Hanzala Chaudary</span><span>Engineering, data &amp; continuous learning.</span><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>
